@@ -12,17 +12,7 @@ Software developer with 6+ years of experience in:
 - BIM Visualization
 - Revit Development
 - Unreal Engine 5
-
-Currently studying:
-
-Graduate Diploma in Management
-Massey University
-
-Applying for:
-
-Master of Software Engineering
-Yoobee College
-
+s
 ## Featured Projects
 
 ### Spatial-Filter-3D-webApp
@@ -40,7 +30,5 @@ Revit model conversion pipeline to GLTF format.
 ## Links
 
 LinkedIn:
-...
+https://www.linkedin.com/in/shahhoxiahou/
 
-GitHub:
-...
