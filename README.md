@@ -4,7 +4,7 @@ Software Developer | WebGL | TypeScript | C++ | Unreal Engine 5
 
 ## About Me
 
-Software developer with 6+ years of experience in:
+Software developer experience in:
 
 - WebGL
 - Babylon.js
@@ -27,8 +27,5 @@ High-performance C++ computation compiled to WebAssembly.
 
 Revit model conversion pipeline to GLTF format.
 
-## Links
 
-LinkedIn:
-https://www.linkedin.com/in/shahhoxiahou/
 
